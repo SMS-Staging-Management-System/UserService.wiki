@@ -3,12 +3,14 @@ The database table data can be automatically created on your local or RDS Oracle
 
 ## Environment Variables
 
-`DB_PASSWORD: (your database password)`
+`db_password (your database password)`
 
-`DB_USERNAME: (your database username)`
+`db_username: (your database username)`
 
-`DB_URL: jdbc:postgresql://znc.anorexicseal.com:5432/userservice`
+`db_url: jdbc:postgresql://znc.anorexicseal.com:5432/userservice`
 
-`DB_SCHEMA: sms`
+`db_schema: sms`
 
 `DEPLOYMENT_STAGE: dev `
+
+`cognito_url: https://t4o3pxu8dj.execute-api.us-west-2.amazonaws.com/dev`
