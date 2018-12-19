@@ -1,1 +1,3 @@
-Welcome to the User Service wiki!
+## Home Page
+
+### About SMS: The Staging-Management-System
